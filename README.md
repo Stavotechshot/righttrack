@@ -1,4 +1,4 @@
-# FitTrack
+# RIGHTTRACK
 
 A React/TypeScript fitness journal with an exercise/equipment library and experimental local push-up tracking.
 
